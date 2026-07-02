@@ -33,7 +33,16 @@ podstawowe wzorce sezonowości.
    git clone https://github.com/haisba/pogoda_big_data_praca_projektowa.git
    cd pogoda_big_data_praca_projektowa
 
-zainstalowanie zaleznosci: pip install -r requirements.txt
-uruchomienie: streamlit run app.py
+2. zainstalowanie zaleznosci:
+   ```bash
+    pip install -r requirements.txt
+   
+3. uruchomienie:
+   ```bash
+   streamlit run app.py
+albo jak nie bedzie widziało ścieżki do streamlit to wystarczy -> 
+  ```bash
+python -m streamlit run app.py
+
 
 
